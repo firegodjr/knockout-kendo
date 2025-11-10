@@ -427,6 +427,7 @@ createBinding({
     }
 });
 
+
 createBinding({
     name: "kendoCalendar",
     defaultOption: VALUE,
@@ -1168,6 +1169,35 @@ createBinding({
     childProp: "item",
     async: true
 });
+
+
+createBinding({
+    name: "kendoTextBox",
+    defaultOption: VALUE,
+    events: {
+        change: VALUE
+    },
+    watch: {
+        enabled: ENABLE,
+        readonly: READONLY,
+        value: VALUE
+    }
+});
+
+
+createBinding({
+    name: "kendoTextArea",
+    defaultOption: VALUE,
+    events: {
+        change: VALUE
+    },
+    watch: {
+        enabled: ENABLE,
+        readonly: READONLY,
+        value: VALUE
+    }
+});
+
 
 createBinding({
     name: "kendoToolBar"

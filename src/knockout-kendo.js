@@ -95,6 +95,10 @@
 
 //import "knockout-kendoTabStrip.js"
 
+//import "knockout-kendoTextBox.js"
+
+//import "knockout-kendoTextArea.js"
+
 //import "knockout-kendoToolBar.js"
 
 //import "knockout-kendoTooltip.js"
