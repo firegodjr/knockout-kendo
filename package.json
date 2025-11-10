@@ -3,9 +3,10 @@
   "version": "0.10.0",
   "homepage": "http://kendo-labs.github.com/knockout-kendo/",
   "author": "Ryan Niemeyer",
+  "contributors": [ "Ethan Schrunk" ],
   "repository": {
     "type": "git",
-    "url": "git://github.com/kendo-labs/knockout-kendo.git"
+    "url": "git://github.com/firegodjr/knockout-kendo.git"
   },
   "main": "./build/knockout-kendo.min.js",
   "licenses": [
@@ -14,6 +15,10 @@
       "url": "http://www.apache.org/licenses/LICENSE-2.0"
     }
   ],
+  "scripts": {
+    "build": "grunt",
+    "postbuild": "./postbuild.sh"
+  },
   "devDependencies": {
     "grunt": "^1.0.4",
     "grunt-contrib-jshint": "^2.1.0",
